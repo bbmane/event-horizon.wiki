@@ -66,8 +66,13 @@ that season — not the announcement date, not a trailer drop, not a
 If the premiere date shifts before it airs (a common occurrence),
 that's a correction to the existing entry, not a new one.
 
-## When something changes after submission
+## Music / Albums: title format and date
 
+For music releases (LPs, EPs, full-length albums), use the official release date on major streaming platforms or physical media.
+
+Always format the title entry as **`Artist - Album Title`** (e.g. `Carpenter Brut - Leather Temple`, `Perturbator - Dangerous Days`) so artist attribution remains consistent.
+
+## When something changes after submission
 - **Date moved, link went dead, tags need adjusting, wrong type selected**
   → [Report a Correction](https://github.com/bbmane/event-horizon/issues/new?template=report-correction.yml).
   A moderator will reopen the original release issue, fix the data, and
