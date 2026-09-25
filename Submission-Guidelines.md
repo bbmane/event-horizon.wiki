@@ -1,4 +1,3 @@
-# Submission Guidelines
 
 This page covers the edge cases that come up when a release doesn't fit
 neatly into "one title, one date." If you're submitting something
