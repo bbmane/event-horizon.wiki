@@ -57,6 +57,20 @@ A few types overlap easily — here's how to classify them:
   use this for illustrated light novels or comics — those go under
   Comic or Manga depending on origin.
 
+## Anime vs. Western/other animated series
+
+**Anime** = animation produced in Japan (regardless of studio nationality
+co-productions, streaming platform, or art style — style alone isn't the
+deciding factor).
+
+Animated series or films produced outside Japan — Western animation,
+Korean/Chinese animated productions not styled as anime, etc. — go under
+**TV Series** (or **Movie** if it's a film) instead, even if they're
+visually inspired by or heavily influenced by anime aesthetics.
+`Bass X Machina` is a good reference case: a Western-produced animated
+series with a clear anime-adjacent art style, submitted and classified as
+**TV Series**, not Anime.
+
 ## Manga: which date to use
 
 Submit **one entry per title**, not one per volume or chapter. Use the
@@ -86,6 +100,21 @@ that's a correction to the existing entry, not a new one.
 For music releases (LPs, EPs, full-length albums), use the official release date on major streaming platforms or physical media.
 
 Always format the title entry as **`Artist - Album Title`** (e.g. `Carpenter Brut - Leather Temple`, `Perturbator - Dangerous Days`) so artist attribution remains consistent.
+
+## No official date yet?
+
+The release date field is optional. If a work has been announced but no
+release date has been confirmed yet, submit it anyway and leave the date
+blank — the entry will sit as `pending` until a moderator adds a confirmed
+date and approves it.
+
+Don't guess a placeholder date "to fill in the field" — an incorrect date
+is worse than no date, since it can slip through review unnoticed. Leave
+it blank instead.
+
+Once an official date is announced, you don't need to resubmit: leave a
+comment on your original issue with the date and a source, or report it as
+a correction if the issue has already been closed.
 
 ## When something changes after submission
 - **Date moved, link went dead, tags need adjusting, wrong type selected**
