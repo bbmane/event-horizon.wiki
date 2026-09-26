@@ -1,5 +1,3 @@
-# Event Horizon — Wiki
-
 Community guidelines and reference docs for the [Event Horizon](https://bbmane.github.io/event-horizon/) calendar.
 
 ## Pages
