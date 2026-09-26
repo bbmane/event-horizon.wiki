@@ -42,6 +42,21 @@ handles it in practice (see `Cyberpunk: Edgerunners [SEASON 2]`, submitted
 independently of the original season). Use the season/sequel marker in the
 title so it's clear at a glance which installment it is.
 
+## Comic vs Book vs Manga
+
+A few types overlap easily — here's how to classify them:
+
+- **Manga** — Japanese, Korean (manhwa), or Chinese (manhua) serialized
+  comics, ongoing or completed.
+- **Comic** — everything else in comics: Western comics, graphic novels,
+  webcomics. If it's a comic adaptation of a sci-fi movie/series/game,
+  it goes here.
+- **Book** — covers both fiction (novels, short stories, anthologies)
+  and non-fiction, as long as the content is sci-fi/cyberpunk themed
+  (e.g. an essay about mecha culture or the story of cyberpunk as a genre). Don't
+  use this for illustrated light novels or comics — those go under
+  Comic or Manga depending on origin.
+
 ## Manga: which date to use
 
 Submit **one entry per title**, not one per volume or chapter. Use the
